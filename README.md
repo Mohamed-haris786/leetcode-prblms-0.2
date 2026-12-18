@@ -17,4 +17,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0387-first-unique-character-in-a-string) |
+## Math
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
