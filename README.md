@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
+| [3536-maximum-product-of-two-digits](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/3536-maximum-product-of-two-digits) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -33,4 +34,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
+## Sorting
+|  |
+| ------- |
+| [3536-maximum-product-of-two-digits](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/3536-maximum-product-of-two-digits) |
 <!---LeetCode Topics End-->
