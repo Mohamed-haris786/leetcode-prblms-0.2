@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0231-power-of-two) |
 | [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/3536-maximum-product-of-two-digits) |
 ## Divide and Conquer
@@ -38,4 +39,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3536-maximum-product-of-two-digits](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/3536-maximum-product-of-two-digits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
