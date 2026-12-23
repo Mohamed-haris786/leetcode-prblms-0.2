@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0387-first-unique-character-in-a-string) |
 ## String
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0387-first-unique-character-in-a-string) |
 ## Math
 |  |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0169-majority-element) |
 | [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
 ## Euler's Totient Function
 |  |
@@ -39,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0169-majority-element) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/3536-maximum-product-of-two-digits) |
 ## Bit Manipulation
 |  |
@@ -48,4 +52,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0231-power-of-two) |
+## Array
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
