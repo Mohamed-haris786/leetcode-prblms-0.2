@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0342-power-of-four) |
 | [0372-super-pow](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0372-super-pow) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/3536-maximum-product-of-two-digits) |
 ## Divide and Conquer
@@ -50,11 +51,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Mohamed-haris786/leetcode-prblms-0.2/tree/master/0342-power-of-four) |
 ## Array
 |  |
 | ------- |
